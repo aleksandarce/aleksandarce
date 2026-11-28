@@ -1,5 +1,12 @@
-## Hi there 👋
+### Hi there 👋
 
+I'm Aleksandar, a Computer Engineering student at Marmara University, Istanbul, graduating early 2027. I'm looking for new-grad roles. I have got my feet wet in some fields like **backend, full-stack or data**.
+
+- **Internships:** Laravel backend development, QA testing & Project Management (2026), and an NLP data pipeline for a Turkish text corpus extending to AI, LLM and Knowledge Distilation research (2025)
+- **Erasmus:** one semester at Politehnica University of Bucharest (2025)
+- **Stack:** PHP / Laravel, Python, SQL, JavaScript, C, Java, C++
+
+- 📫 **How to reach me**: [LinkedIn](https://www.linkedin.com/in/petreski-aleksandar)
 <!--
 **aleksandarce/aleksandarce** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
